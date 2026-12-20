@@ -1,0 +1,264 @@
+THE BANYAN ROAD — FULL VIDEO PRODUCTION PROMPT (10:00, 16:9)
+Channel: The Dark Story Night · Genre: Indian folklore horror (chudail legend) · Runtime 10:00 · 51 shots · 4 chapters
+
+=== 1. MASTER PROMPT (paste into a one-shot video / story tool) ===
+Create a 10-minute 3D CGI animated horror film, 16:9, titled 'The Banyan Road'. On National Highway 44 in Telangana, truck drivers have one rule: after midnight, never stop at the old banyan tree. Raju, a 45-year-old lorry driver, and his 19-year-old helper Chotu drive overnight from Hyderabad to Nagpur. At Pochamma's roadside dhaba they hear the legend of Kamala, a bride who drowned in a monsoon flood beside the banyan 30 years ago after eleven trucks drove past her without stopping. After midnight the fog comes, and the road loops them back to the banyan again and again while a woman in a white saree waves. On the fourth pass Raju stops. She sits between them, dripping river water, her feet on backwards. She vanishes, then appears in the rear-view mirror and points to a temple across the stream: her husband's village. Raju chooses to drive her home, but the temple lamp goes out. They have driven in a circle back to the banyan, the cab floods, and in the mirror Kamala whispers, 'Eleven trucks drove past me. Now you know how it felt.' At dawn police find the truck running, the cab full of water, one silver anklet on the seat. Final image: three pale ghosts waving under the banyan — Kamala, Raju and Chotu.
+Style: 3D CGI animated feature film, dark Indian folklore horror, moonlit night on a Telangana national highway, volumetric fog, deep navy-blue night grade with warm amber headlight and lamp light, anamorphic 2.39 look framed in 16:9, shallow depth of field, slow dolly push-ins, subtle film grain, photoreal textures, 24fps, no text on screen.
+Structure: cold open (police at dawn) → title card → Chapter 1 The Warning → Chapter 2 The Loop → Chapter 3 The Passenger → Chapter 4 The Last Ride → end card. Deep, slow, calm male narrator with light reverb, English with an Indian setting. Burned-in captions, keywords in red.
+
+=== 2. CHARACTER LOCKS (paste the matching line into every shot the character is in) ===
+- RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet
+- CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+- POCHAMMA, 70-year-old dhaba owner, small and hunched, white hair in a bun, faded green cotton saree, thick glasses, wooden walking stick
+- KAMALA, the ghost bride, young woman in a soaking-wet WHITE bridal saree, very long wet black hair hanging over her face to her waist, silver anklets, pale glowing skin with a soft cold halo, backward-facing feet (only shown in the feet shot)
+- KAMALA (alive, flashback), young bride, 20, in a red-and-gold bridal saree, jasmine in her braided hair, gold jewellery, gentle smile
+
+=== 3. STYLE LOCK (append to every shot prompt) ===
+3D CGI animated feature film, dark Indian folklore horror, moonlit night on a Telangana national highway, volumetric fog, deep navy-blue night grade with warm amber headlight and lamp light, anamorphic 2.39 look framed in 16:9, shallow depth of field, slow dolly push-ins, subtle film grain, photoreal textures, 24fps, no text on screen
+Negative: no cartoon faces, no text or watermarks, no modern city, no daylight (except the dawn police shots), no extra characters, no gore.
+
+=== 4. AUDIO DESIGN ===
+Narrator: deep, slow male storyteller, about 125 words per minute, 0.85 s pauses between lines, 1–2 s silences before reveals, light room reverb.
+Bed: low drone throughout + sparse dark piano notes (muted during red-grade reveals and title cards). Loudness −14 LUFS.
+Stingers: low cinematic boom + white flash on every 'hit' shot (title, 'fourth time he stopped', backward feet, mirror face, lamp goes out, final smile).
+
+=== 5. SHOT-BY-SHOT PROMPTS (start–end · ~8–15 s clips; generate each, then trim to the narration) ===
+
+--- COLD OPEN (0:00) ---
+SHOT 01 | 0:00–0:14 | a colossal ancient banyan tree on a curve of NH-44, dense canopy, hundreds of aerial roots hanging like curtains, red sacred threads tied around the fused trunk, an empty two-lane highway with faded yellow centre dashes, full moon, fog rolling across the road; grey-blue dawn light, police jeep with flashing red and blue lights, the orange lorry parked under the tree with its engine still running and headlights on.
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble, night crickets.
+   VO: On the sixth of March, police found a truck under the old banyan tree on National Highway forty-four. The engine was still running. The headlights were still on.
+SHOT 02 | 0:14–0:23 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; cold brown water flooding up through the floor of the cab.
+   Camera/FX: slow push-in, headlights / light flickering.
+   SFX: diesel truck engine rumble, water gurgling and rising.
+   VO: The cabin was full of water, even though it hadn't rained in a month. The driver and his helper were never found.
+SHOT 03 | 0:23–0:32 | a colossal ancient banyan tree on a curve of NH-44, dense canopy, hundreds of aerial roots hanging like curtains, red sacred threads tied around the fused trunk, an empty two-lane highway with faded yellow centre dashes, full moon, fog rolling across the road.
+   Camera/FX: slow push-in, framed on the banyan tree, headlights / light flickering.
+   SFX: silver anklet bells jingling, night crickets.
+   VO: All that was left on the driver's seat was a single silver anklet. This is what happened that night.
+SHOT 04 | 0:32–0:38 | TITLE CARD: 'The Banyan Road' / subtitle 'An Indian highway horror story'. Bold white condensed font on black with a faint blue glow, slow push-in. Low boom on cut.
+
+--- CHAPTER 1: THE WARNING (0:38) ---
+SHOT 05 | 0:38–0:42 | TITLE CARD: 'Chapter one — The Warning'. Bold white condensed font on black with a faint blue glow, slow push-in.
+SHOT 06 | 0:42–1:01 | side view of an orange Indian Tata lorry painted 'HORN OK PLEASE' with a marigold garland and lemon-chilli charm on the grille, driving on a dark highway through silhouetted dry trees, headlights cutting the night.
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble, night crickets.
+   VO: Raju had driven National Highway forty-four for twenty-two years. Hyderabad to Nagpur, twice a week. He knew every pothole, every speed breaker, and every dhaba that served real ghee.
+SHOT 07 | 1:01–1:19 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble.
+   VO: That night, the load was late, and the company wanted it in Nagpur by sunrise. So Raju decided to drive straight through. No sleep. No stopping. His helper, Chotu, was nineteen, and he sang old film songs the whole way. Badly.
+SHOT 08 | 1:19–1:29 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on Chotu.
+   SFX: diesel truck engine rumble.
+   VO: Raju told him that if he sang one more song, he would leave him on the side of the road. Chotu just laughed, and sang louder.
+SHOT 09 | 1:29–1:41 | a roadside dhaba at 11 PM: tin-roof shack glowing warm, strings of coloured bulbs, charpai cots outside, a steel chai kettle steaming on a wood-fire stove, parked lorries in the background, full moon; Raju and Chotu sitting with steel glasses of chai, Pochamma standing by the kettle.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes | POCHAMMA, 70-year-old dhaba owner, small and hunched, white hair in a bun, faded green cotton saree, thick glasses, wooden walking stick
+   Camera/FX: slow push-in.
+   SFX: night crickets.
+   VO: At eleven, they stopped at Pochamma's dhaba near Kamareddy for chai. Pochamma was seventy years old. She had been pouring tea on that highway since before the road was paved.
+SHOT 10 | 1:41–2:01 | a roadside dhaba at 11 PM: tin-roof shack glowing warm, strings of coloured bulbs, charpai cots outside, a steel chai kettle steaming on a wood-fire stove, parked lorries in the background, full moon; Raju and Chotu sitting with steel glasses of chai, Pochamma standing by the kettle.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes | POCHAMMA, 70-year-old dhaba owner, small and hunched, white hair in a bun, faded green cotton saree, thick glasses, wooden walking stick
+   Camera/FX: slow push-in.
+   SFX: night crickets.
+   VO: Raju told her about the deadline. Driving straight through, he said. No stopping. Pochamma put down the kettle. Then listen to me, she said. After the Kamareddy turn, there is an old banyan tree. After midnight, you do not stop there. Not for anything.
+SHOT 11 | 2:01–2:13 | FLASHBACK 30 years ago, sepia-toned: a village wedding mandap draped in marigold garlands, rows of clay diyas glowing, a bullock cart loaded with wedding gifts.
+   Characters: KAMALA (alive, flashback), young bride, 20, in a red-and-gold bridal saree, jasmine in her braided hair, gold jewellery, gentle smile
+   Camera/FX: slow push-in, sepia flashback grade.
+   SFX: distant temple bells.
+   VO: Thirty years ago, a young bride named Kamala was travelling to her husband's village. Her family's bullock cart carried her wedding gifts, her new saree, and all her hopes.
+SHOT 12 | 2:13–2:28 | FLASHBACK, sepia-toned, heavy monsoon rain: the highway flooded by a bursting stream, brown water rushing over the road, the banyan tree in the background, rain streaks.
+   Characters: KAMALA (alive, flashback), young bride, 20, in a red-and-gold bridal saree, jasmine in her braided hair, gold jewellery, gentle smile — waving desperately at passing trucks
+   Camera/FX: slow push-in, sepia flashback grade.
+   SFX: heavy monsoon rain.
+   VO: But the monsoon came early that year. The stream beside the banyan burst its banks and flooded the highway. The cart was swept away. And Kamala was left alone on the road, in her wet wedding saree.
+SHOT 13 | 2:28–2:39 | FLASHBACK, sepia-toned, heavy monsoon rain: the highway flooded by a bursting stream, brown water rushing over the road, the banyan tree in the background, rain streaks.
+   Characters: KAMALA (alive, flashback), young bride, 20, in a red-and-gold bridal saree, jasmine in her braided hair, gold jewellery, gentle smile — waving desperately at passing trucks
+   Camera/FX: slow push-in, framed on Kamala, sepia flashback grade.
+   SFX: heavy monsoon rain, diesel truck engine rumble.
+   VO: She waved at every truck that passed. Eleven trucks drove past her that night. Not one of them stopped.
+SHOT 14 | 2:39–2:51 | a colossal ancient banyan tree on a curve of NH-44, dense canopy, hundreds of aerial roots hanging like curtains, red sacred threads tied around the fused trunk, an empty two-lane highway with faded yellow centre dashes, full moon, fog rolling across the road.
+   Camera/FX: slow push-in, framed on the banyan tree, sepia flashback grade, headlights / light flickering.
+   SFX: water gurgling and rising.
+   VO: In the morning, villagers found her in the stream, under the banyan, still dressed as a bride. Except when they pulled her out, her red saree had turned completely white.
+SHOT 15 | 2:51–3:03 | a roadside dhaba at 11 PM: tin-roof shack glowing warm, strings of coloured bulbs, charpai cots outside, a steel chai kettle steaming on a wood-fire stove, parked lorries in the background, full moon.
+   Characters: POCHAMMA, 70-year-old dhaba owner, small and hunched, white hair in a bun, faded green cotton saree, thick glasses, wooden walking stick
+   Camera/FX: slow push-in, framed on Pochamma.
+   SFX: night crickets.
+   VO: Since then, Pochamma said, she waits there. She asks every driver for a lift. If you stop, she rides with you. And she never gets out.
+SHOT 16 | 3:03–3:16 | a roadside dhaba at 11 PM: tin-roof shack glowing warm, strings of coloured bulbs, charpai cots outside, a steel chai kettle steaming on a wood-fire stove, parked lorries in the background, full moon; Raju and Chotu sitting with steel glasses of chai, Pochamma standing by the kettle.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in.
+   SFX: night crickets.
+   VO: Raju laughed, and threw a few coins on the table. Chotu didn't laugh. Before they left, he tied a fresh lemon and chilli to the truck's grille, and touched it twice, for luck.
+
+--- CHAPTER 2: THE LOOP (3:16) ---
+SHOT 17 | 3:16–3:21 | TITLE CARD: 'Chapter two — The Loop'. Bold white condensed font on black with a faint blue glow, slow push-in.
+SHOT 18 | 3:21–3:38 | side view of an orange Indian Tata lorry painted 'HORN OK PLEASE' with a marigold garland and lemon-chilli charm on the grille, driving on a dark highway through silhouetted dry trees, headlights cutting the night.
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble, night crickets.
+   VO: They drove on. The highway emptied. No headlights in front of them. None behind. At twelve forty-seven, the fog came. Thick and white, like someone had poured milk over the road.
+SHOT 19 | 3:38–3:50 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; the banyan tree appearing ahead in the headlights; a tiny pale woman in a white saree waving slowly under the tree; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on the windshield / road ahead.
+   SFX: diesel truck engine rumble.
+   VO: Then the headlights found the banyan. And under the banyan, a woman in a white saree, waving. Slowly. Like she had all the time in the world.
+SHOT 20 | 3:50–4:02 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, handheld camera shake.
+   SFX: diesel truck engine rumble.
+   VO: Chotu grabbed Raju's arm. Raju didn't slow down. He pressed the accelerator, and the truck roared past her, so close her hair moved in the wind.
+SHOT 21 | 4:02–4:11 | side view of an orange Indian Tata lorry painted 'HORN OK PLEASE' with a marigold garland and lemon-chilli charm on the grille, driving on a dark highway through silhouetted dry trees, headlights cutting the night.
+   Camera/FX: slow pull-back, slow pull-back.
+   SFX: diesel truck engine rumble.
+   VO: Chotu turned around in his seat. The road behind them was empty.
+SHOT 22 | 4:11–4:20 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; the banyan tree appearing ahead in the headlights; a tiny pale woman in a white saree waving slowly under the tree; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, headlights / light flickering.
+   SFX: diesel truck engine rumble.
+   VO: Ten minutes later, the road curved. And there was the banyan again. The same red threads. The same woman. Waving.
+SHOT 23 | 4:20–4:33 | side view of an orange Indian Tata lorry painted 'HORN OK PLEASE' with a marigold garland and lemon-chilli charm on the grille, driving on a dark highway through silhouetted dry trees, headlights cutting the night.
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble, night crickets.
+   VO: Raju checked the milestone by the road. Nagpur. Four hundred and twelve kilometres. It was the exact same stone they had passed ten minutes before.
+SHOT 24 | 4:33–4:46 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; the banyan tree appearing ahead in the headlights; a tiny pale woman in a white saree waving slowly under the tree; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on the windshield / road ahead, headlights / light flickering.
+   SFX: diesel truck engine rumble.
+   VO: He drove past again. Faster. Ten minutes later, the banyan. This time she was standing closer to the road. Close enough for the headlights to show her feet.
+SHOT 25 | 4:46–5:00 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, headlights / light flickering.
+   SFX: diesel truck engine rumble, an old Telugu wedding song crackling from the radio by itself.
+   VO: Then the engine started coughing. The radio turned on by itself, playing an old wedding song Raju hadn't heard since he was a boy. He switched it off. It kept playing.
+SHOT 26 | 5:00–5:14 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble, an old Telugu wedding song crackling from the radio by itself.
+   VO: He tried to turn the truck around. Back to the dhaba. Back to the lights, and the chai, and the people. But every road he took bent and curved, and brought them back to the same fog, the same tree, the same woman.
+SHOT 27 | 5:14–5:22 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on Chotu.
+   SFX: diesel truck engine rumble.
+   VO: Chotu was crying now. Bhai, he said. She won't let us go. Please. Stop the truck.
+SHOT 28 | 5:22–5:36 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on Raju.
+   SFX: diesel truck engine rumble.
+   VO: Raju remembered something his mother used to say, when he was a boy in the village. A spirit that is refused will keep asking. Not because it is angry. Because it has nothing else left to do.
+SHOT 29 | 5:36–5:43 | a colossal ancient banyan tree on a curve of NH-44, dense canopy, hundreds of aerial roots hanging like curtains, red sacred threads tied around the fused trunk, an empty two-lane highway with faded yellow centre dashes, full moon, fog rolling across the road; the orange lorry parked under the tree, headlights on.
+   Characters: KAMALA, the ghost bride, young woman in a soaking-wet WHITE bridal saree, very long wet black hair hanging over her face to her waist, silver anklets, pale glowing skin with a soft cold halo, backward-facing feet (only shown in the feet shot)
+   Camera/FX: slow push-in, framed on the banyan tree, hard cut with a one-frame white flash and camera shake, ghostly glow pulsing slowly.
+   SFX: diesel truck engine rumble.
+   VO: On the fourth time, Raju stopped.
+   ★ THUMBNAIL FRAME
+
+--- CHAPTER 3: THE PASSENGER (5:43) ---
+SHOT 30 | 5:43–5:48 | TITLE CARD: 'Chapter three — The Passenger'. Bold white condensed font on black with a faint blue glow, slow push-in.
+SHOT 31 | 5:48–6:04 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right, Kamala sitting between them dripping water, hair over her face.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | KAMALA, the ghost bride, young woman in a soaking-wet WHITE bridal saree, very long wet black hair hanging over her face to her waist, silver anklets, pale glowing skin with a soft cold halo, backward-facing feet (only shown in the feet shot) | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble, silver anklet bells jingling.
+   VO: The passenger door opened by itself. She climbed in without a word, and the cabin filled with the smell of river mud and jasmine. She sat between them, her long hair hanging over her face, water dripping on the floor.
+SHOT 32 | 6:04–6:13 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right, Kamala sitting between them dripping water, hair over her face.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | KAMALA, the ghost bride, young woman in a soaking-wet WHITE bridal saree, very long wet black hair hanging over her face to her waist, silver anklets, pale glowing skin with a soft cold halo, backward-facing feet (only shown in the feet shot) | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on the windshield / road ahead.
+   SFX: diesel truck engine rumble, silver anklet bells jingling.
+   VO: Raju drove. He didn't look at her. He couldn't. Every time the truck hit a bump, her anklets jingled.
+SHOT 33 | 6:13–6:23 | extreme low close-up on the cab floor mat: a woman's pale wet legs seated, knees pointing forward but her feet turned BACKWARDS — heels in front, toes behind — silver anklets, water dripping into a puddle, Raju's dark foot on the pedal for contrast.
+   Camera/FX: slow push-in, hard cut with a one-frame white flash and camera shake.
+   SFX: silver anklet bells jingling, diesel truck engine rumble.
+   VO: Chotu looked down at the sound. Her feet were on backwards. Heels in front. Toes behind.
+SHOT 34 | 6:23–6:31 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, handheld camera shake.
+   SFX: diesel truck engine rumble.
+   VO: Raju slammed the brakes. The seat between them was empty. Not wet. Not even warm.
+SHOT 35 | 6:31–6:43 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble.
+   VO: For a moment, they just breathed. Raju laughed. A broken, ugly laugh. Just tired, he told himself. He reached up to fix the mirror.
+SHOT 36 | 6:43–6:56 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; thick white fog filling the road ahead; CLOSE-UP of the rear-view mirror: Kamala sitting in the sleeper berth behind them, wet hair parting to reveal a young, beautiful, exhausted pale face with glowing eyes; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on the rear-view mirror, hard cut with a one-frame white flash and camera shake, ghostly glow pulsing slowly.
+   SFX: diesel truck engine rumble.
+   VO: She was in the back, in the sleeper berth, sitting perfectly still. Her hair parted, and for the first time, they saw her face. Young. Beautiful. And so, so tired.
+SHOT 37 | 6:56–7:12 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; in the distance through the windshield, a small temple with a single lamp across the stream; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on the windshield / road ahead.
+   SFX: diesel truck engine rumble, distant temple bells.
+   VO: She raised one wet finger and pointed out of the windshield. To a dirt road leading off the highway, across the stream, to a little temple with a single lamp burning. Her husband's village. The place she never reached.
+SHOT 38 | 7:12–7:20 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; in the distance through the windshield, a small temple with a single lamp across the stream; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on Chotu.
+   SFX: diesel truck engine rumble.
+   VO: Chotu whispered, Bhai. She doesn't want to hurt us. She just wants to go home.
+
+--- CHAPTER 4: THE LAST RIDE (7:20) ---
+SHOT 39 | 7:20–7:24 | TITLE CARD: 'Chapter four — The Last Ride'. Bold white condensed font on black with a faint blue glow, slow push-in.
+SHOT 40 | 7:24–7:39 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; in the distance through the windshield, a small temple with a single lamp across the stream; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on Raju.
+   SFX: diesel truck engine rumble.
+   VO: Raju looked at that dirt road for a long time. Every instinct from twenty-two years of night driving told him to put his foot down and never look back. But he kept thinking about those eleven trucks.
+SHOT 41 | 7:39–7:50 | FLASHBACK, sepia-toned, heavy monsoon rain: the highway flooded by a bursting stream, brown water rushing over the road, the banyan tree in the background, rain streaks.
+   Characters: KAMALA (alive, flashback), young bride, 20, in a red-and-gold bridal saree, jasmine in her braided hair, gold jewellery, gentle smile — waving desperately at passing trucks
+   Camera/FX: slow push-in, sepia flashback grade.
+   SFX: heavy monsoon rain, diesel truck engine rumble.
+   VO: Eleven drivers, warm and dry in their cabins, watching a girl in a wedding saree wave in the rain. And deciding she wasn't their problem.
+SHOT 42 | 7:50–8:00 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; in the distance through the windshield, a small temple with a single lamp across the stream; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on Raju.
+   SFX: diesel truck engine rumble.
+   VO: He thought, thirty years ago, I would have been one of them. I would have driven past too. He turned the wheel.
+SHOT 43 | 8:00–8:15 | a narrow old stone bridge over a dark stream at night, on the far bank a small South Indian village temple with a stepped tower and a single oil lamp burning, its reflection on the water; the orange lorry crossing the bridge, headlights on.
+   Camera/FX: slow push-in.
+   SFX: diesel truck engine rumble, distant temple bells.
+   VO: So Raju did what eleven drivers hadn't done. He turned off the highway, and took her home. The truck crossed an old stone bridge over the stream.
+SHOT 44 | 8:15–8:30 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; in the distance through the windshield, a small temple with a single lamp across the stream; CLOSE-UP of the rear-view mirror: Kamala sitting in the sleeper berth behind them, wet hair parting to reveal a young, beautiful, exhausted pale face with glowing eyes; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, ghostly glow pulsing slowly.
+   SFX: diesel truck engine rumble, distant temple bells.
+   VO: In the mirror, Kamala was smiling. A single tear ran down her cheek. Ahead, the temple lamp glowed, and they could hear wedding bells. Raju smiled too. For the first time that night, he wasn't afraid.
+SHOT 45 | 8:30–8:34 | a narrow old stone bridge over a dark stream at night, on the far bank a small South Indian village temple with a stepped tower and a single oil lamp burning, its reflection on the water; the orange lorry crossing the bridge, headlights on; the temple lamp suddenly goes out, everything plunges into darkness.
+   Camera/FX: slow push-in, hard cut with a one-frame white flash and camera shake, headlights / light flickering.
+   SFX: diesel truck engine rumble.
+   VO: Then the lamp went out.
+SHOT 46 | 8:34–8:50 | a colossal ancient banyan tree on a curve of NH-44, dense canopy, hundreds of aerial roots hanging like curtains, red sacred threads tied around the fused trunk, an empty two-lane highway with faded yellow centre dashes, full moon, fog rolling across the road; the orange lorry parked under the tree, headlights on.
+   Camera/FX: slow push-in, framed on the banyan tree, blood-red colour grade, ghostly glow pulsing slowly, headlights / light flickering.
+   SFX: diesel truck engine rumble, water gurgling and rising.
+   VO: The headlights showed no temple. No village. No bridge. Only the banyan tree, its roots hanging down like open arms. They had never left the highway. They had driven in a circle, straight back to the stream.
+SHOT 47 | 8:50–9:03 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; cold brown water flooding up through the floor of the cab; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, handheld camera shake, blood-red colour grade.
+   SFX: water gurgling and rising, diesel truck engine rumble.
+   VO: Water came up through the floor. Cold, brown monsoon water, in a month without rain. Chotu screamed. Raju pulled at the door. It wouldn't open.
+SHOT 48 | 9:03–9:18 | inside the truck cab at night: windshield showing the dark highway lit by headlights, marigold garland along the top of the windshield, rear-view mirror with a lemon-chilli charm hanging from it, glowing green dashboard dials, big steering wheel; cold brown water flooding up through the floor of the cab; CLOSE-UP of the rear-view mirror: Kamala's smile stretching unnaturally wide, glowing eyes; Raju at the wheel on the left, Chotu in the passenger seat on the right.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes
+   Camera/FX: slow push-in, framed on the rear-view mirror, blood-red colour grade, ghostly glow pulsing slowly, fast accelerating push-in to the face, hard cut with a one-frame white flash and camera shake.
+   SFX: water gurgling and rising.
+   VO: In the mirror, Kamala's smile kept stretching. Wider. And wider. And she said, so softly, Eleven trucks drove past me. Now you know how it felt.
+SHOT 49 | 9:18–9:27 | a colossal ancient banyan tree on a curve of NH-44, dense canopy, hundreds of aerial roots hanging like curtains, red sacred threads tied around the fused trunk, an empty two-lane highway with faded yellow centre dashes, full moon, fog rolling across the road; grey-blue dawn light, police jeep with flashing red and blue lights, the orange lorry parked under the tree with its engine still running and headlights on.
+   Camera/FX: slow pull-back, slow pull-back.
+   SFX: diesel truck engine rumble, night crickets.
+   VO: The police found the truck the next morning. Engine running. Cabin full of water. And one silver anklet on the seat.
+SHOT 50 | 9:27–9:48 | a colossal ancient banyan tree on a curve of NH-44, dense canopy, hundreds of aerial roots hanging like curtains, red sacred threads tied around the fused trunk, an empty two-lane highway with faded yellow centre dashes, full moon, fog rolling across the road.
+   Characters: RAJU, 45-year-old Telugu truck driver, heavy build, thick black moustache, sun-dark skin, checked blue lungi, white cotton vest, red towel over his right shoulder, silver kada bracelet — now a pale glowing ghost, waving at the camera | KAMALA, the ghost bride, young woman in a soaking-wet WHITE bridal saree, very long wet black hair hanging over her face to her waist, silver anklets, pale glowing skin with a soft cold halo, backward-facing feet (only shown in the feet shot) | CHOTU, 19-year-old truck helper, skinny, messy black hair, oversized yellow T-shirt, earphones around his neck, nervous eyes — now a pale glowing ghost, waving at the camera
+   Camera/FX: slow push-in, framed on the banyan tree, ghostly glow pulsing slowly.
+   SFX: night crickets, silver anklet bells jingling.
+   VO: Drivers on N H forty-four still slow down at the old banyan after midnight. They say a woman in white waves at the headlights. But lately, they say, she isn't alone. Now there are three of them.
+
+--- END (9:48) ---
+SHOT 51 | 9:48–9:59 | END CARD: 'THE DARK STORY NIGHT', line 'Would you have stopped for her? Tell us in the comments.', red SUBSCRIBE button.
+   VO: Would you have stopped for her? Tell me in the comments. And subscribe to The Dark Story Night, for a new story every night.
+
+=== 6. THUMBNAIL PROMPT ===
+3D CGI horror thumbnail, 1280x720: a glowing pale ghost bride in a white saree with long wet black hair standing under a giant dark banyan tree with red threads on its trunk, an orange Indian lorry's headlight beam hitting her, full moon, fog. Left side, huge bold text: 'DON'T STOP' in yellow, 'FOR HER' in white, thick black outline.
+
+=== 7. UPLOAD ===
+Title: Never Stop For The Woman Under The Banyan Tree | Indian Highway Horror Story
+Chapters: 0:00 Cold open · 0:38 Chapter 1: The Warning · 3:16 Chapter 2: The Loop · 5:43 Chapter 3: The Passenger · 7:20 Chapter 4: The Last Ride · 9:48 End
