@@ -1,0 +1,34 @@
+{
+  "title": "Grandma Called At 3AM",
+  "pattern": "dead-relative phone call + warning + twist that flips the warning",
+  "palette": "blue",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "hook_text": "She died last year...",
+  "red_words": ["GRANDMA", "DIED", "DOOR", "SMILING", "EARS", "LOCK", "BACK", "NOT"],
+  "characters": {
+    "me":      {"name": "Maya", "role": "narrator", "kind": "adult", "hair": "long", "build": 0.9},
+    "grandma": {"name": "Grandma Ruth", "role": "died last March", "kind": "old", "hair": "bun", "dress": true},
+    "visitor": {"name": "The Visitor", "role": "wears her face", "kind": "entity", "hair": "bun", "dress": true, "height": 1.15, "eyes": true, "grin": true, "eye_color": [0.2, 0.2, 1.0]}
+  },
+  "scenes": [
+    {"setting": "phone", "args": {"caller": "GRANDMA", "time_txt": "3:07"}, "fx": ["hit"],
+     "lines": ["My grandma died last March.", "Last night, at three A.M., my phone lit up with her name."]},
+    {"setting": "room", "chars": [{"id": "me", "x": 0.6, "override": {"pose": "phone"}}],
+     "lines": ["I answered. It was her voice. Soft. Shaking.", "She said, sweetheart, listen to me.", {"t": "Whatever happens tonight, do not open the door for me.", "pause": 0.6}]},
+    {"setting": "house", "args": {"lit": [0, 0, 1]}, "chars": [{"id": "visitor", "x": 0.5, "s": 0.55}], "fx": ["hit", "flicker", "pulse"],
+     "lines": ["Then the line went dead.", "And someone knocked on my front door."]},
+    {"setting": "hallway", "args": {"end_open": false, "feet": true}, "zoom": [1.0, 1.35], "fx": ["flicker"],
+     "lines": ["Three slow knocks. Then her voice, right outside.", {"t": "Sweetheart. It's so cold out here. Let me in.", "pause": 0.6}]},
+    {"setting": "house", "args": {"lit": [0, 0, 0]}, "chars": [{"id": "visitor", "x": 0.5, "s": 1.6, "dy": 0.1}], "fx": ["hit", "red", "fast", "pulse"], "focus": [0.5, 0.12],
+     "lines": ["I looked through the peephole. It was Grandma. Smiling.", "But Grandma never smiled like that.", {"t": "Her smile went all the way to her ears.", "pause": 0.7}]},
+    {"setting": "room", "args": {"bed": false}, "chars": [{"id": "me", "x": 0.62, "s": 1.0}, {"id": "visitor", "x": 0.2, "s": 1.05, "flip": true}], "fx": ["hit", "flicker", "pulse", "shake"],
+     "lines": ["I backed away. Then, behind me, the back door creaked open.", "And Grandma whispered, sweetheart, I told you not to open the front door.", "I never said the back one was locked."], "hold": 0.8}
+  ],
+  "upload": {
+    "title": "My Dead Grandma Called Me At 3AM 📞 #shorts #scarystories",
+    "description": "She died last March. Last night she called with a warning... Would you have opened the door?\n\nNew scary stories every night on The Dark Story Night. Original fiction.\n\n#scarystory #horrorstories #creepy #horror #shorts",
+    "tags": ["scary stories", "horror shorts", "creepy stories", "3am stories", "grandma horror story", "dark story night", "short horror story", "animated horror story"],
+    "pinned": "Which grandma was real? 👇"
+  }
+}

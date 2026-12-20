@@ -1,0 +1,33 @@
+{
+  "title": "The 3:17 Customer",
+  "pattern": "night-shift routine + broken routine + CCTV reveal + identity twist",
+  "palette": "green",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "hook_text": "Same man. Same time. Every night.",
+  "red_words": ["3:17", "WET", "COLD", "BEHIND", "MONITOR", "WRONG", "ME", "ONE"],
+  "characters": {
+    "me":  {"name": "Danny", "role": "night clerk", "kind": "adult", "build": 1.1},
+    "man": {"name": "The Customer", "role": "never blinks", "kind": "adult", "hair": "hat", "height": 1.12, "build": 0.85, "eyes": true, "eye_color": [0.6, 1.0, 0.7]}
+  },
+  "scenes": [
+    {"setting": "store", "chars": [{"id": "me", "x": 0.3}], "fx": ["hit"],
+     "lines": ["I work the night shift at a gas station in the middle of nowhere.", "Every night, at exactly three seventeen, the same man walks in."]},
+    {"setting": "store", "chars": [{"id": "me", "x": 0.25}, {"id": "man", "x": 0.72, "flip": true}], "fx": ["pulse"],
+     "lines": ["He buys one bottle of water. He never speaks. He never blinks.", {"t": "And he always pays in coins that are wet, and cold.", "pause": 0.5}]},
+    {"setting": "road", "fx": ["flicker"], "zoom": [1.0, 1.2],
+     "lines": ["Last night, three seventeen came, and he didn't show up.", "For the first time in eight months, the parking lot was empty."]},
+    {"setting": "store", "chars": [{"id": "me", "x": 0.3}], "monitor": [{"id": "me", "x": 0.4}, {"id": "man", "x": 0.6}], "fx": ["hit", "flicker"], "focus": [0.76, 0.57], "zoom": [1.0, 1.6],
+     "lines": ["Then I glanced at the security monitor.", {"t": "He was there. Standing right behind me. Inside the store.", "pause": 0.6}]},
+    {"setting": "store", "chars": [{"id": "man", "x": 0.42, "s": 1.25, "flip": true}, {"id": "me", "x": 0.58, "s": 1.0}], "fx": ["red", "pulse", "fast"], "focus": [0.5, 0.25],
+     "lines": ["I didn't turn around. I watched him on the screen.", "He leaned down, and whispered in my ear.", {"t": "You've been counting the wrong customer.", "pause": 0.7}]},
+    {"setting": "monitor", "monitor": [{"id": "man", "x": 0.5}], "fx": ["hit", "pulse"], "zoom": [1.0, 1.25],
+     "lines": ["That's when I noticed. On the monitor, there was only one person behind the counter.", "And it wasn't me."], "hold": 1.0}
+  ],
+  "upload": {
+    "title": "Same Man Visits My Gas Station At 3:17 Every Night ⛽ #shorts #scarystories",
+    "description": "Eight months. Same man. Same bottle of water. Then the CCTV showed something I can't explain...\n\nNew scary stories every night on The Dark Story Night. Original fiction.\n\n#scarystory #nightshift #horrorstories #creepy #shorts",
+    "tags": ["night shift horror story", "gas station horror", "scary stories", "creepy stories", "cctv horror", "dark story night", "short horror story", "animated horror story"],
+    "pinned": "Who was really working the night shift? 👀"
+  }
+}

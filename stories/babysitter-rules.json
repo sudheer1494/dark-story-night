@@ -1,0 +1,34 @@
+{
+  "title": "The Babysitter Rules",
+  "pattern": "rules horror + voice mimic + double reveal + rule twist ending",
+  "palette": "violet",
+  "voice": "af_bella",
+  "speed": 0.92,
+  "hook_text": "Rule #3 saved my life",
+  "red_words": ["RULE", "UPSTAIRS", "DON'T", "DOWN", "NEITHER", "LILY", "TWO"],
+  "characters": {
+    "me":    {"name": "Jess", "role": "babysitter", "kind": "adult", "hair": "long", "build": 0.9},
+    "lily":  {"name": "Lily", "role": "the girl", "kind": "child", "hair": "long", "dress": true, "height": 0.62},
+    "other": {"name": "The Other Lily", "role": "upstairs", "kind": "entity", "hair": "long", "dress": true, "height": 0.95, "eyes": true, "grin": true, "eye_color": [1.0, 0.25, 0.9]}
+  },
+  "scenes": [
+    {"setting": "note", "args": {"title": "House Rules", "items": ["1. Lily goes to bed at 8.", "2. Never open the basement door.", "!3. If Lily calls you from upstairs, DON'T GO."]}, "fx": ["hit"], "zoom": [1.0, 1.12],
+     "lines": ["The parents left me a list of rules before they went out.", "Rule one. Lily goes to bed at eight. Rule two. Never open the basement door.", {"t": "Rule three. If Lily calls you from upstairs, don't go.", "pause": 0.5}]},
+    {"setting": "room", "args": {"bed": false}, "chars": [{"id": "me", "x": 0.55}],
+     "lines": ["I thought it was a joke. Until eleven P.M.", "Lily's voice came from upstairs. Can you come here? I'm scared."]},
+    {"setting": "hallway", "args": {"stairs": true, "end_open": false}, "chars": [{"id": "me", "x": 0.5, "s": 0.9, "dy": 0.06}], "fx": ["flicker"], "zoom": [1.0, 1.2],
+     "lines": ["I stood at the bottom of the stairs. Rule three. Don't go.", {"t": "She called again. Louder. Please! There's something in my room!", "pause": 0.5}]},
+    {"setting": "room", "args": {"bed": false}, "chars": [{"id": "me", "x": 0.6}, {"id": "lily", "x": 0.38}], "fx": ["hit"],
+     "lines": ["Then someone tugged my sleeve.", "Lily was standing right next to me. Wide awake. Shaking.", {"t": "She whispered, that's not me up there.", "pause": 0.6}]},
+    {"setting": "hallway", "args": {"stairs": true, "end_open": false}, "chars": [{"id": "other", "x": 0.52, "s": 0.55, "dy": -0.30}], "fx": ["red", "pulse", "fast", "hit"], "focus": [0.52, 0.36],
+     "lines": ["The voice upstairs went quiet.", {"t": "Then, in Lily's voice, it said, fine. I'll come down.", "pause": 0.6}]},
+    {"setting": "note", "args": {"title": "House Rules", "items": ["1. Lily goes to bed at 8.", "2. Never open the basement door.", "3. If Lily calls you from upstairs, DON'T GO.", "!4. If two Lilys find you, neither of them is Lily."]}, "fx": ["hit", "flicker"], "focus": [0.5, 0.6], "zoom": [1.0, 1.3],
+     "lines": ["I looked back at the list. At the very bottom, in smaller writing.", "Rule four. If two Lilys find you, neither of them is Lily."], "hold": 1.0}
+  ],
+  "upload": {
+    "title": "The Parents Left Me 4 Babysitting Rules… 📝 #shorts #scarystories",
+    "description": "Rule three: if Lily calls you from upstairs, don't go. I should have read rule four first.\n\nNew scary stories every night on The Dark Story Night. Original fiction.\n\n#rulesHorror #scarystory #babysitter #creepy #shorts",
+    "tags": ["babysitter horror story", "rules horror", "scary stories", "creepy stories", "dark story night", "short horror story", "animated horror story", "voice mimic"],
+    "pinned": "Which Lily would you trust? 👇"
+  }
+}

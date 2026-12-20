@@ -1,0 +1,126 @@
+THE DARK STORY NIGHT — 60-SECOND 3D CGI CINEMATIC SCRIPTS (Set 1)
+
+How to use: 8 shots x ~7.5 s = 60 s. Narration ≈ 145–155 words at a slow horror pace.
+Paste the CHARACTER LOCK line into every shot prompt so the character looks the same in every clip.
+Global style line (add to every shot): "3D CGI animated film, Pixar-meets-horror cinematic lighting, volumetric fog, shallow depth of field, 9:16 vertical, 24fps, moody teal and amber grade"
+
+Ending types used: LOOP (last frame = first frame, drives rewatches), TWIST (new fact flips the story), CLOSED (the threat wins and it's final).
+
+====================================================================
+1. THE 13TH FLOOR  — ending: LOOP
+====================================================================
+CHARACTER LOCK: Arjun, 30s Indian office worker, slim, white shirt with loosened grey tie, black backpack, tired eyes, short black hair.
+
+Shot 1 (0–7s) | Empty glass office tower at night, Arjun enters a steel elevator alone, fluorescent flicker.
+  VO: "Every night I take the last elevator down from the twelfth floor."
+Shot 2 (7–15s) | Close-up of elevator panel, buttons 1 to 12, the "13" button slowly lights red by itself.
+  VO: "This building has twelve floors. So why was there a button for thirteen?"
+Shot 3 (15–22s) | Elevator display rolls 11, 12, 13. Arjun steps back against the mirror wall.
+  VO: "I didn't press it. The elevator went up anyway."
+Shot 4 (22–30s) | Doors open onto an identical dark office floor, every monitor showing a frozen image of Arjun's face.
+  VO: "The doors opened on my own floor. My desk. My chair. My coffee mug."
+Shot 5 (30–37s) | Slow push to a figure sitting at Arjun's desk, back turned, same shirt and tie.
+  VO: "And someone sitting in my seat, typing."
+Shot 6 (37–45s) | The figure turns: it is Arjun, eyes completely black, smiling.
+  VO: "He turned around. He had my face. He said, you're late."
+Shot 7 (45–53s) | Arjun backs into the elevator, frantically pressing 1. Doors close on the double waving.
+  VO: "I pressed ground floor until my finger bled."
+Shot 8 (53–60s) | Same shot as Shot 1: empty lobby, Arjun enters the elevator, but his reflection in the doors doesn't move.
+  VO: "Every night, I take the last elevator down. I just don't remember getting out."
+
+====================================================================
+2. HIGHWAY LIFT (Indian folklore — Chudail)  — ending: CLOSED
+====================================================================
+CHARACTER LOCK A: Raju, 40s truck driver, thick moustache, checked lungi and vest, red towel on shoulder, Tata truck with painted "Horn OK Please".
+CHARACTER LOCK B: The woman, white saree, very long wet black hair covering her face, bare feet, silver anklets.
+
+Shot 1 | Lonely Telangana highway at 2 AM, truck headlights cutting through fog, banyan tree ahead.
+  VO: "Drivers on this highway have one rule. After midnight, never stop near the old banyan tree."
+Shot 2 | Under the banyan, a woman in a white saree waves slowly in the headlights.
+  VO: "That night, a woman was standing under it. Alone. Soaking wet. It hadn't rained in weeks."
+Shot 3 | Raju's face lit by the dashboard, hesitating, then braking.
+  VO: "Raju told himself she needed help. He stopped."
+Shot 4 | She climbs into the cab, hair hiding her face, water dripping on the seat.
+  VO: "She got in without a word. She smelled like river mud and jasmine."
+Shot 5 | Close-up on her anklets, then camera tilts down: her feet are on backwards.
+  VO: "Then her anklets jingled. Raju looked down. Her feet were facing the wrong way."
+Shot 6 | Raju slams the brakes, the passenger seat is suddenly empty and dry.
+  VO: "He slammed the brakes. The seat was empty. Completely dry."
+Shot 7 | Raju laughs nervously, wipes sweat, looks in the rear-view mirror.
+  VO: "He laughed. Just tired, he told himself. Then he checked the mirror."
+Shot 8 | Mirror: the woman sitting directly behind him, hair parting to show a wide smile, her hand on his shoulder. Cut to black, anklet jingle.
+  VO: "She was in the back seat. And she whispered, now we don't have to stop."
+
+====================================================================
+3. THE SNOWMAN  — ending: TWIST
+====================================================================
+CHARACTER LOCK A: Mia, 7-year-old girl, red knitted hat, yellow raincoat, brown pigtails.
+CHARACTER LOCK B: The snowman, coal eyes, crooked stick arms, carrot nose, unusually tall.
+
+Shot 1 | Snowy suburban front yard at dawn, Mia proudly finishing a snowman.
+  VO: "My daughter built a snowman on Monday. She named him Mr. Frost."
+Shot 2 | Tuesday morning, snowman now halfway across the yard, facing the house.
+  VO: "On Tuesday, he was standing in the middle of the yard."
+Shot 3 | Father at window, coffee in hand, chuckling, thinking neighbor kids moved it.
+  VO: "I figured the neighbor kids were messing with us."
+Shot 4 | Wednesday: snowman right at the porch steps, coal eyes looking up at the upstairs window.
+  VO: "On Wednesday, he was at our front steps. Looking up at her window."
+Shot 5 | Father knocks the snowman over with a shovel, snow scatters.
+  VO: "So I knocked him down. Mia cried all night."
+Shot 6 | Thursday dawn: the yard is empty. A trail of snow-filled footprints leads from the yard to the front door.
+  VO: "Thursday morning, the yard was empty. But there were wet footprints. Going inside."
+Shot 7 | Father runs upstairs, opens Mia's door; her bed is full of melting snow, carrot on the pillow.
+  VO: "Mia's bed was soaked. A carrot on her pillow. She was gone."
+Shot 8 | Wide shot: across the street, a new small snowman in a red knitted hat stands beside a tall one, both facing the house.
+  VO: "Next morning, there were two snowmen in the yard. The small one was wearing her hat."
+
+====================================================================
+4. DEEP SIGNAL  — ending: TWIST + LOOP
+====================================================================
+CHARACTER LOCK: Captain Elena Vos, 40s, short silver hair, navy submarine uniform, scar on left eyebrow. Submarine "ORCA-7".
+
+Shot 1 | Research submarine ORCA-7 descending into black ocean, only its lights visible.
+  VO: "At eleven thousand metres, nothing should be talking."
+Shot 2 | Control room, red light, sonar operator freezes, hand on headphones.
+  VO: "Then our sonar picked up a distress call. From below us."
+Shot 3 | Screen shows text: "MAYDAY — ORCA-7 — HULL BREACH".
+  VO: "It was our call sign. Our sub's name. Calling for help."
+Shot 4 | Elena leans into the screen; the timestamp reads tomorrow's date.
+  VO: "And the timestamp was tomorrow."
+Shot 5 | Exterior: lights sweep the trench floor and find a wrecked submarine — ORCA-7 painted on its side.
+  VO: "Our lights found the wreck an hour later. Same name. Same hull number."
+Shot 6 | Inside the wreck, a skeleton in a captain's uniform, silver hair, scar on the eyebrow skull area, holding a note.
+  VO: "In the captain's chair, someone was still holding a note."
+Shot 7 | Close-up note, handwritten: "DON'T ANSWER THE SIGNAL."
+  VO: "In my handwriting, it said: don't answer the signal."
+Shot 8 | Back in control room: the hull groans, a crack spiders across the window, the sonar operator says "Captain, we're already transmitting." Cut to Shot 1 descent.
+  VO: "That's when I realized. Our radio had been sending the mayday all along."
+
+====================================================================
+5. THE MIRROR LAG  — ending: CLOSED
+====================================================================
+CHARACTER LOCK: Priya, 20s, long wavy black hair, oversized grey hoodie, small nose ring, bathroom with old gold-framed mirror.
+
+Shot 1 | Late night bathroom, Priya brushing teeth, warm bulb flickering.
+  VO: "I noticed it three days after we moved in. My reflection was late."
+Shot 2 | Split-moment: Priya turns her head, reflection follows half a second after.
+  VO: "Half a second. Every move I made, it copied. Just slower."
+Shot 3 | Priya waves slowly, reflection waves late, she laughs nervously.
+  VO: "I told myself it was the old glass. Tired eyes."
+Shot 4 | Tonight: Priya stands still, staring. The reflection blinks. She didn't.
+  VO: "Tonight I stood perfectly still. And my reflection blinked first."
+Shot 5 | Reflection tilts its head and smiles; Priya's face is pure fear.
+  VO: "Then it smiled at me. I wasn't smiling."
+Shot 6 | Reflection raises a hand and presses it to the glass; the glass ripples like water.
+  VO: "It pressed its hand against the glass. And the glass gave way."
+Shot 7 | Hard cut to black, a scream, the bulb shatters.
+  VO: "I don't remember what happened next."
+Shot 8 | Morning, same bathroom: Priya calmly brushing teeth, perfectly in sync now. Camera pushes into the mirror: the real Priya is inside, pounding silently on the glass.
+  VO: "My reflection isn't late anymore. Because now I'm the one in here."
+
+====================================================================
+PRODUCTION NOTES
+- Engine options: free = Wan 2.x / HunyuanVideo (GitHub, needs an 24GB+ GPU or a rented one); paid = vidIQ in this chat (MiniMax H3, Veo 3.1, Seedance etc., quoted per video before anything is charged).
+- Voice: Kokoro (free, already in the dark-story-night-shorts skill) — am_onyx for male narrators, af_bella for female.
+- Make each shot 8 s, trim to timing in the edit; keep the CHARACTER LOCK line identical in every prompt.
+- Upload titles: "I Took The Elevator To Floor 13…", "Never Give A Lift After Midnight", "My Daughter's Snowman Kept Moving Closer", "Our Submarine Got A Mayday From Itself", "My Reflection Was Half A Second Late".

@@ -1,0 +1,166 @@
+THE DARK STORY NIGHT — 10-MINUTE 3D CGI CINEMATIC SCRIPTS (Set 1)
+
+Format: about 1,150–1,250 words of narration at a slow horror pace (about 125 words per minute) plus 60–80 s of music beats, silences and reveals = about 10:00. 56 shots per film, 8–12 s each.
+Global style line (paste into every shot prompt): "3D CGI animated feature film, cinematic horror lighting, volumetric fog, anamorphic lens, shallow depth of field, 16:9, 24fps, teal-and-amber grade, photoreal textures"
+Paste the CHARACTER LOCK lines into every shot a character appears in, word for word.
+Both are long versions of the 60-second Shorts. Post the Short first, then pin a comment linking to the full film.
+
+######################################################################
+FILM 1: DEEP SIGNAL   (sci-fi horror · ending: closed + loop · 10:00)
+######################################################################
+
+CHARACTER LOCKS
+- ELENA VOS: captain, 45, short silver hair, scar through left eyebrow, navy deep-sea uniform with ORCA-7 patch, calm grey eyes
+- KENJI MORI: sonar operator, 26, slim, black undercut hair, oversized headphones, hoodie under his uniform jacket
+- TOMAS RIVERA: engineer, 55, broad build, grey beard, grease-stained orange coveralls, reading glasses on a cord
+- DR. AMARA OKAFOR: marine biologist, 34, braided hair tied up, round glasses, white lab vest over a uniform
+- ORCA-7: white-and-orange research submarine, bubble-glass front window, two robotic arms, "ORCA-7" stencilled on its side
+
+---------------- COLD OPEN (0:00 – 0:50)
+Shots: (1) Pitch-black ocean, a single beam of light sweeps the trench floor. (2) The beam finds a crushed submarine half-buried in silt. (3) Slow push along its side to the stencilled name ORCA-7. (4) Inside the flooded cockpit, a skeleton in a captain's uniform still holding a sealed plastic note. (5) Extreme close-up on the note: "DON'T ANSWER THE SIGNAL." (6) Title card: DEEP SIGNAL.
+VO: "There is a place in the Pacific where the ocean floor drops eleven kilometres into the dark. Fishermen call it the Hollow. For forty years, every buoy that drifted above it recorded the same thing: a signal, coming from the bottom. A voice. Nobody ever went down to find out whose. Until us."
+
+---------------- ACT 1: THE DESCENT (0:50 – 3:10)
+Shots: (7) Support ship at dawn, crane lowering ORCA-7 into grey swells. (8) Elena climbing down the hatch, looking at the sky one last time. (9) Cockpit interior, four crew strapping in, Tomas tapping a pressure gauge. (10) ORCA-7 slipping beneath the waves, light fading from blue to black. (11) Depth counter rolling: 1,000 m. (12) Amara pressed to the window as glowing jellyfish drift past. (13) Kenji adjusting headphones, waveform screen calm and green. (14) Depth 6,000 m: the hull creaks, everyone looks up. (15) Tomas laughing it off and patting the wall. (16) Depth 9,000 m: no more life outside, pure black. (17) Elena writing in a paper logbook.
+VO: "My name is Elena Vos. I've captained ORCA-7 for nine years. I've taken her deeper than any submarine of her class, and I've always brought her home.
+The mission briefing was one page long. Somewhere at the bottom of the Hollow, something had been transmitting on an emergency frequency since 1984. The navy had sent robots twice. The first one came back with nothing. The second one didn't come back at all. Its last photo was just black water, and in the corner, the faint orange edge of something man-made.
+Nobody wanted to say it out loud, but we all knew why they'd picked a crewed submarine this time. Robots don't make judgment calls. People do.
+Our crew was small. Kenji, our sonar operator, who could hear a shrimp click from two kilometres away. Tomas, our engineer, who talked to the hull like it was an old dog. And Doctor Amara Okafor, who had spent her whole career waiting for this dive.
+At one thousand metres, the sunlight was gone. At three thousand, the jellyfish came, glowing like lanterns. Amara named every one of them.
+At six thousand metres, the hull groaned. Tomas just patted the wall and said, 'She's complaining. That means she's alive.'
+By nine thousand metres, there was nothing outside. No fish. No glow. Just black, pressing on the glass with the weight of a thousand elephants on every square inch.
+I wrote in the logbook, like I always do. Depth nine thousand. All systems normal. Crew in good spirits.
+It was the last normal thing I ever wrote."
+
+---------------- ACT 2: THE SIGNAL (3:10 – 5:40)
+Shots: (18) Kenji freezing, hand pressed to his headphones. (19) The waveform screen spiking red. (20) The crew gathering behind Kenji's chair. (21) Speakers crackle, a distorted voice. (22) Screen text decoding: "MAYDAY MAYDAY — ORCA-7 — HULL BREACH — DEPTH 11,040". (23) Close on Elena's face, lit red. (24) Timestamp on screen: tomorrow's date, 04:17. (25) Tomas shaking his head: "It's a glitch." (26) Amara staring out at the black. (27) Elena: "Nobody touches the radio." (28) Kenji scrolling the transmit log, going pale. (29) Log entries: "OUTGOING — 03:58 — 04:02 — 04:06" repeating.
+VO: "At eleven thousand metres, Kenji took off his headphones and said, 'Captain. Someone's down here.'
+The signal was coming from directly below us. Faint, broken, looping every four minutes. The computer decoded it while we watched.
+Mayday. Mayday. ORCA-7. Hull breach. Depth eleven thousand and forty.
+Our name. Our depth. Our emergency.
+Tomas said it had to be an echo. Our own sonar bouncing back off the trench walls. But echoes don't send a timestamp. And the timestamp on that mayday said tomorrow. Four seventeen in the morning.
+Then Kenji cleaned up the audio and played the voice underneath the static. We all leaned in.
+It was a woman. Calm, tired, counting down the depth the way I always do. Eleven thousand and twenty. Eleven thousand and thirty. Hull breach. Hull breach.
+Tomas looked at me. Amara looked at me. Kenji wouldn't look at me at all.
+Because it was my voice.
+I made him play it again. And again. I wanted to find something wrong with it. A word I would never say. A breath in the wrong place. There wasn't one. It even had the little cough I get when the cabin air gets dry.
+Tomas wanted to surface right away. Amara wanted to keep going, to find the source. Kenji said nothing. He just kept writing down the times. Three fifty-eight. Four oh two. Four oh six. Every four minutes, like a heartbeat.
+Amara whispered something I'll never forget. 'What if the Hollow doesn't just go down? What if it goes forward?'
+I gave one order. Nobody answers it. Nobody touches the radio.
+Then Kenji opened the transmission log, and the colour left his face.
+Captain, he said. We already are. Every four minutes, since we passed ten thousand metres, our radio had been sending a message. Nobody had pressed a single button."
+
+---------------- ACT 3: THE WRECK (5:40 – 8:00)
+Shots: (30) ORCA-7 descending the final metres, lights hitting silt. (31) Silhouette of a second submarine emerging from the dark. (32) Crew faces pressed to the glass. (33) Exterior: identical sub, crushed, "ORCA-7" on the hull, same scratches. (34) Tomas launching a small yellow underwater drone. (35) Drone POV entering a breach in the wreck. (36) Drone light passing four flooded seats. (37) Skeleton in orange coveralls, reading glasses on a cord. (38) Skeleton with a headphone set fused to its skull. (39) Skeleton in a white vest, round glasses resting on the silt. (40) Captain's chair: skeleton with a scarred brow ridge holding a sealed note. (41) Drone arm turning the note: "DON'T ANSWER THE SIGNAL", signed E.V. (42) Elena touching her own scar. (43) Amara crying silently.
+VO: "We found it twenty minutes later, lying on the floor of the Hollow like it had been waiting for us.
+ORCA-7. Our hull number. Our paint. Even the dent on the left arm where Tomas had hit a rock in Fiji, three years ago.
+Tomas sent in the drone. Nobody spoke. We just watched the screen.
+The first skeleton wore orange coveralls. Reading glasses on a cord.
+The second still had headphones around what was left of its head.
+The third had round glasses lying in the mud beside it.
+And in the captain's chair, the last one was holding a note sealed in plastic. Above its eye socket, the bone had a scar. Through the left eyebrow.
+The drone turned the note over. It was my handwriting. My initials.
+Don't answer the signal.
+Amara started to cry. Tomas sat down on the floor. Kenji kept saying, 'That's us. That's tomorrow. That's us.'
+Tomas tried to start the ascent. The ballast pumps whined and the submarine didn't move. Not an inch. Like something underneath had taken hold of us and decided we were staying.
+Amara found her voice first. She said the Hollow wasn't a trench. It was a fold. A place where the pressure was so great that time itself had been squeezed together, so that tonight and tomorrow were lying on top of each other, like two pages stuck in a wet book. The wreck wasn't a warning from someone else. It was us, a few hours further down the page.
+I asked her the only question that mattered. Can we change it?
+She took off her glasses, wiped them, and put them back on. 'I don't know,' she said. 'Maybe that's what the note is for.'
+I just looked at the clock. Three fifty-one in the morning. Twenty-six minutes until the time on the mayday."
+
+---------------- ACT 4: FOUR SEVENTEEN (8:00 – 10:00)
+Shots: (44) Elena ripping the radio cables out with both hands. (45) Sparks, alarms. (46) Tomas yelling, pumps roaring. (47) A hairline crack spidering across the bubble window. (48) Clock: 04:12. (49) Elena writing a note in the logbook, tearing it out, sealing it in a plastic bag. (50) Close-up: "DON'T ANSWER THE SIGNAL. — E.V." (51) Elena realizing what she's doing and freezing. (52) The radio, cables torn out, light still blinking: TRANSMITTING. (53) Clock: 04:17. Window bursts, white water, cut to black. (54) Silence. Sonar ping. (55) Far above, a new white-and-orange sub descends: "ORCA-8". (56) Final shot, the wreck on the trench floor, a faint radio light blinking inside.
+VO: "I tore the radio apart with my bare hands. Cables, circuit boards, the antenna feed. Tomas screamed at me. Kenji just watched the screen. The transmission log kept counting.
+Outgoing. Outgoing. Outgoing.
+Kenji grabbed my wrist. He was shaking. 'Captain, the light. Look at the light.' The radio had no power, no cables, no antenna. And the little red transmit light was still blinking. Every four minutes.
+Tomas stopped yelling. He sat down beside me on the floor, took off his reading glasses, and let them hang on their cord. He said, 'Nine years, Elena. She always brought us home.' Then he patted the wall. Gently. Like saying goodbye to an old dog.
+Amara pressed both hands to the window, staring out at the wreck. At herself. I think she was taking notes in her head, right to the end. That was who she was.
+At four twelve, the window cracked. A thin silver line, crawling across the glass like frost.
+And I did the only thing I could think of. I wrote a warning. For whoever came next. I tore out the page and sealed it in plastic.
+Don't answer the signal.
+I was holding it in my hand when I understood. This was the note. I was always going to write it. Every word of our mayday, every warning in my handwriting, all of it was what brought us down here.
+The Hollow doesn't kill you. It uses you. It uses your voice to call the next ones down.
+At four seventeen, the ocean came in.
+If you are reading this, you are not reading it. You're hearing it. On a frequency from eleven kilometres below the Pacific. Every four minutes.
+So please.
+Whatever you do.
+Don't answer."
+
+######################################################################
+FILM 2: THE BANYAN ROAD   (Indian folklore horror · ending: closed · 10:00)
+######################################################################
+
+CHARACTER LOCKS
+- RAJU: truck driver, 45, thick moustache, sun-dark skin, checked blue lungi, white vest, red towel on shoulder, silver kada bracelet
+- CHOTU: cleaner and helper, 19 (adult), skinny, messy hair, oversized yellow T-shirt, earphones around his neck
+- POCHAMMA: dhaba owner, 70s, white hair in a bun, green cotton saree, thick glasses, wooden walking stick
+- KAMALA (the woman in white): white bridal saree soaked through, very long wet black hair over her face, silver anklets, backward-facing feet, glowing pale eyes only in reveals
+- THE TRUCK: orange Tata truck, painted "HORN OK PLEASE", marigold garland and lemon-chilli charm on the grille
+- THE BANYAN: huge ancient banyan tree with hanging roots, red threads tied around the trunk, on a curve of NH-44 near a dry stream
+
+---------------- COLD OPEN (0:00 – 0:45)
+Shots: (1) Dawn mist on an empty highway, police jeep lights flashing. (2) The orange truck parked under the banyan, engine still running. (3) Constable opening the cab door, water pouring out. (4) Close-up: one silver anklet on the driver's seat. (5) Wide: the banyan, roots swaying with no wind. (6) Title: THE BANYAN ROAD.
+VO: "On the sixth of March, police found a truck under the old banyan tree on National Highway 44. The engine was still running. The headlights were still on. The cabin was full of water, even though it hadn't rained in a month. The driver and his helper were never found. All that was left on the seat was a single silver anklet. This is what happened that night."
+
+---------------- ACT 1: THE WARNING (0:45 – 3:20)
+Shots: (7) Hyderabad at dusk, the truck pulling out of a busy yard. (8) Raju chewing paan, Chotu dancing to music in the passenger seat. (9) Highway at night, truck lights streaking. (10) Roadside dhaba glowing with string lights, cots outside. (11) Pochamma serving chai in steel glasses. (12) Raju boasting with his hands. (13) Pochamma stopping, her glasses catching the light. (14) Flashback in sepia: a village wedding, a young bride, Kamala, laughing. (15) Flashback: monsoon flood, Kamala stranded on the road in her wet bridal saree, waving at passing trucks. (16) Flashback: trucks splashing past her one after another. (17) Flashback: the stream rising, her hand disappearing under brown water beside the banyan. (18) Present: Chotu has stopped laughing. (19) Raju throwing coins on the table and standing up.
+VO: "Raju had driven NH-44 for twenty-two years. Hyderabad to Nagpur, twice a week. He knew every pothole, every speed breaker, every dhaba that served real ghee.
+That night, the load was late, and the company wanted it in Nagpur by sunrise. So Raju decided to drive straight through. Chotu, his nineteen-year-old helper, sang film songs the whole way, badly.
+At eleven, they stopped at Pochamma's dhaba for chai. Raju told her about the deadline. Driving straight through, he said, no stopping.
+Pochamma put down the kettle. 'Then listen to me,' she said. 'After the Kamareddy turn, there is an old banyan tree. After midnight, you do not stop there. Not for anything.'
+She told them the story. Thirty years ago, a bride named Kamala was going to her husband's village. The monsoon came early. The stream beside the banyan flooded the road. Her family's bullock cart was swept away, and she was left alone on the highway in her wet wedding saree, waving at every truck that passed.
+Eleven trucks drove past her that night. Not one stopped.
+In the morning, they found her in the stream, under the banyan, still in her bridal red. Except that when they pulled her out, the saree had turned white.
+'Since then,' Pochamma said, 'she waits there. She asks every driver for a lift. If you stop, she rides with you. And she never gets out.'
+Raju laughed and paid for the chai. Chotu didn't laugh. He tied a lemon and chilli to the grille before they left."
+
+---------------- ACT 2: THE LOOP (3:20 – 5:50)
+Shots: (20) Fog rolling across the highway, the truck slowing. (21) Dashboard clock: 12:47. (22) Headlights reveal the banyan, red threads fluttering. (23) Under it, a woman in white, waving slowly. (24) Chotu grabbing Raju's arm. (25) Raju pressing the accelerator, the truck roaring past, her hair swinging. (26) Chotu looking back: she's gone. (27) Ten minutes later: the same curve, the same banyan, the same woman. (28) Raju checking a milestone: "Nagpur 412 km", same as before. (29) Third pass: she is closer to the road, her feet in the headlights. (30) Engine stuttering, lights flickering, radio playing an old wedding song by itself. (31) Chotu begging: "Stop, Raju bhai, please, she won't let us go." (32) Raju braking hard, the truck stopping right beside her.
+VO: "At twelve forty-seven, the fog came. Thick and white, like someone had poured milk over the highway.
+And then the headlights found the banyan. And under the banyan, a woman in a white saree, waving. Slowly. Like she had all the time in the world.
+Raju didn't slow down. He drove past her so close her hair moved in the wind. Chotu turned around. The road behind them was empty.
+Ten minutes later, the road curved. And there was the banyan. The same red threads. The same woman. Waving.
+Raju checked the milestone. Nagpur, four hundred and twelve kilometres. The exact same stone.
+He drove past again. Faster. Ten minutes later, the banyan. This time she was standing closer to the road. Close enough for the headlights to show her feet.
+The engine started coughing. The radio turned on by itself, playing an old wedding song Raju hadn't heard since he was a boy.
+Chotu was crying now. 'Bhai, she won't let us go. Please. Stop the truck.'
+Raju shouted at him to shut up. He switched off the radio. It kept playing. He tried to turn the truck around, to go back to the dhaba, back to the lights and the chai and the people. But every road he took bent and curved and brought them back to the same fog, the same tree, the same woman.
+He remembered something his mother used to say when he was a boy in the village. A spirit that is refused will keep asking. Not because it is angry. Because it has nothing else left to do.
+On the fourth time, Raju stopped."
+
+---------------- ACT 3: THE PASSENGER (5:50 – 8:10)
+Shots: (33) The passenger door opening by itself. (34) Kamala climbing in, water streaming from her saree onto the floor. (35) She sits between Raju and Chotu, hair hiding her face. (36) Raju gripping the wheel, knuckles white, driving on. (37) Close-up: her silver anklets jingling with every bump. (38) Chotu glancing down: her feet face backward. (39) Chotu's terrified face. (40) Raju slamming the brakes: the seat is empty and dry. (41) Both men breathing hard. Raju laughs shakily. (42) Raju adjusting the rear-view mirror. (43) Mirror: Kamala sitting in the sleeper berth behind them, hair parting, pale eyes glowing. (44) She points a wet finger out the windshield, toward a dirt road across the stream. (45) Faint lights of an old village temple across a narrow bridge.
+VO: "She climbed in without a word. The cabin filled with the smell of river mud and jasmine. She sat between them, her hair hanging over her face, water dripping on the floor.
+Raju drove. He didn't look at her. He couldn't.
+Every time the truck hit a bump, her anklets jingled. Chotu looked down at the sound. Then he looked at Raju with eyes as wide as plates. Her feet were on backwards. Heels in front, toes behind.
+Raju slammed the brakes. The seat beside them was empty. Not wet. Not even warm.
+For a moment, they just breathed. Raju laughed, a broken, ugly laugh. He reached up to fix the mirror.
+She was in the back, in the sleeper berth, sitting perfectly still. Her hair parted, and for the first time, they saw her face. Young. Beautiful. And so, so tired.
+She raised one finger and pointed out the windshield. To a dirt road leading off the highway, across the stream, to a little temple with a single lamp burning.
+Her husband's village. The place she never reached.
+Chotu whispered, 'Bhai. She doesn't want to hurt us. She just wants to go home.'
+Raju looked at the dirt road for a long time. Every instinct he had built over twenty-two years of night driving told him to put his foot down and never look back. But he kept thinking about those eleven trucks. Eleven drivers, warm and dry in their cabins, watching a girl in a wedding saree wave in the rain, and deciding she wasn't their problem.
+He thought, I would have been one of them. Thirty years ago, I would have driven past too.
+He turned the wheel."
+
+---------------- ACT 4: THE LAST RIDE (8:10 – 10:00)
+Shots: (46) Raju turning the truck onto the dirt road. (47) The truck crossing a narrow old bridge over black water. (48) Kamala in the mirror, smiling softly, a tear on her cheek. (49) The temple ahead, lamp glowing, wedding bells ringing faintly. (50) Raju smiling with relief. (51) The temple lamp suddenly blowing out. (52) Headlights reveal: no temple, only the banyan tree, its roots reaching out. (53) Water flooding into the cab through the floor. (54) Kamala's face in the mirror, her smile stretching wide: "Now you know how it felt." (55) Exterior: the truck sinking into the old stream bed as roots wrap around it. (56) Present day: a different truck's headlights; under the banyan, three figures waving: a woman in white, a man in a lungi with a red towel, and a skinny boy in a yellow T-shirt.
+VO: "So Raju did what eleven drivers hadn't done thirty years ago. He turned off the highway and took her home.
+The truck crossed an old stone bridge over the stream. In the mirror, Kamala was smiling. A tear ran down her cheek. Ahead, the temple lamp glowed, and they could hear wedding bells. Raju smiled too. For the first time that night, he wasn't afraid.
+Then the lamp went out.
+The headlights showed no temple. No village. Only the banyan tree, its roots hanging down like open arms. They had never left the highway. They had driven in a circle, straight back to the stream.
+Water came up through the floor. Cold, brown monsoon water, in a month without rain.
+In the mirror, Kamala's smile kept stretching, wider and wider, and she said, so softly:
+'Eleven trucks drove past me. Now you know how it felt.'
+The police found the truck the next morning, engine running, the cabin full of water and one silver anklet on the seat.
+Drivers on NH-44 still slow down at the old banyan after midnight. They say a woman in white waves at the headlights.
+But lately, they say, she isn't alone.
+Now there are three of them."
+
+######################################################################
+PRODUCTION NOTES
+- Shot count: Deep Signal 56, Banyan Road 56. Generate each at 8–10 s, then trim to the VO in the edit.
+- Keep a "consistency pack" for each film: one front-view and one side-view image of each character, used as reference images in every clip.
+- Sound: low drone bed, sonar pings / truck engine rumble, one hard impact at each act break, silence before every reveal.
+- Thumbnails: Deep Signal = the skeleton holding the note against the black. Banyan Road = a white-saree silhouette in the headlights under the banyan.
+- Long-form titles: "We Found Our Own Submarine At The Bottom Of The Ocean" · "Never Stop For The Woman Under The Banyan Tree | Indian Horror Story".
