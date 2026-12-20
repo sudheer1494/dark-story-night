@@ -1,0 +1,1480 @@
+{
+ "title": "The Banyan Road",
+ "format": "landscape",
+ "palette": "blue",
+ "voice": "am_onyx",
+ "speed": 0.85,
+ "pause": 0.85,
+ "hook_text": "They found the truck. Never the driver.",
+ "hook_secs": 5,
+ "thumb_text": [
+  "DON'T STOP",
+  "FOR HER"
+ ],
+ "red_words": [
+  "BANYAN",
+  "MIDNIGHT",
+  "STOP",
+  "ELEVEN",
+  "BACKWARDS",
+  "WHITE",
+  "EMPTY",
+  "THREE",
+  "FEET",
+  "MIRROR",
+  "HOME"
+ ],
+ "characters": {
+  "raju": {
+   "name": "Raju",
+   "role": "truck driver, 22 years",
+   "kind": "adult",
+   "build": 1.25,
+   "lungi": true,
+   "towel": true
+  },
+  "chotu": {
+   "name": "Chotu",
+   "role": "his helper, 19",
+   "kind": "adult",
+   "build": 0.78,
+   "height": 0.95
+  },
+  "pochamma": {
+   "name": "Pochamma",
+   "role": "dhaba owner",
+   "kind": "old",
+   "hair": "bun",
+   "dress": true,
+   "height": 0.9
+  },
+  "kamala": {
+   "name": "Kamala",
+   "role": "the bride under the banyan",
+   "kind": "adult",
+   "build": 0.85,
+   "hair": "verylong",
+   "dress": true,
+   "tint": [
+    0.8,
+    0.83,
+    0.88
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "setting": "banyan",
+   "args": {
+    "truck": true,
+    "police": true
+   },
+   "chapter": "Cold open",
+   "sfx": [
+    "engine",
+    "crickets"
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "lines": [
+    "On the sixth of March, police found a truck under the old banyan tree on National Highway forty-four.",
+    "The engine was still running. The headlights were still on."
+   ],
+   "hold": 2.0
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "water": true
+   },
+   "sfx": [
+    "engine",
+    "water"
+   ],
+   "fx": [
+    "flicker"
+   ],
+   "lines": [
+    "The cabin was full of water, even though it hadn't rained in a month.",
+    "The driver and his helper were never found."
+   ]
+  },
+  {
+   "setting": "banyan",
+   "fx": [
+    "flicker"
+   ],
+   "sfx": [
+    "jingle",
+    "crickets"
+   ],
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.3
+   ],
+   "lines": [
+    "All that was left on the driver's seat was a single silver anklet.",
+    {
+     "t": "This is what happened that night.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "title_card",
+   "args": {
+    "title": "The Banyan Road",
+    "subtitle": "An Indian highway horror story"
+   },
+   "fx": [
+    "hit"
+   ],
+   "hold": 6.0,
+   "zoom": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "setting": "title_card",
+   "args": {
+    "kicker": "Chapter one",
+    "title": "The Warning"
+   },
+   "chapter": "Chapter 1: The Warning",
+   "hold": 4.5,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "setting": "truck_road",
+   "sfx": [
+    "engine",
+    "crickets"
+   ],
+   "lines": [
+    "Raju had driven National Highway forty-four for twenty-two years.",
+    "Hyderabad to Nagpur, twice a week.",
+    "He knew every pothole, every speed breaker, and every dhaba that served real ghee."
+   ],
+   "hold": 3.0
+  },
+  {
+   "setting": "cab",
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "lines": [
+    "That night, the load was late, and the company wanted it in Nagpur by sunrise.",
+    "So Raju decided to drive straight through. No sleep. No stopping.",
+    "His helper, Chotu, was nineteen, and he sang old film songs the whole way. Badly."
+   ]
+  },
+  {
+   "setting": "cab",
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.65,
+    0.4
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "lines": [
+    "Raju told him that if he sang one more song, he would leave him on the side of the road.",
+    "Chotu just laughed, and sang louder."
+   ]
+  },
+  {
+   "setting": "dhaba",
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.28
+    },
+    {
+     "id": "chotu",
+     "x": 0.36,
+     "s": 0.95
+    },
+    {
+     "id": "pochamma",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "sfx": [
+    "crickets"
+   ],
+   "lines": [
+    "At eleven, they stopped at Pochamma's dhaba near Kamareddy for chai.",
+    "Pochamma was seventy years old. She had been pouring tea on that highway since before the road was paved."
+   ]
+  },
+  {
+   "setting": "dhaba",
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.28
+    },
+    {
+     "id": "chotu",
+     "x": 0.36,
+     "s": 0.95
+    },
+    {
+     "id": "pochamma",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "sfx": [
+    "crickets"
+   ],
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.35
+   ],
+   "lines": [
+    "Raju told her about the deadline. Driving straight through, he said. No stopping.",
+    "Pochamma put down the kettle.",
+    "Then listen to me, she said. After the Kamareddy turn, there is an old banyan tree.",
+    {
+     "t": "After midnight, you do not stop there. Not for anything.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "wedding",
+   "chars": [
+    {
+     "id": "kamala",
+     "x": 0.5,
+     "override": {
+      "tint": null,
+      "hair": "long"
+     }
+    }
+   ],
+   "fx": [
+    "sepia"
+   ],
+   "sfx": [
+    "bells"
+   ],
+   "lines": [
+    "Thirty years ago, a young bride named Kamala was travelling to her husband's village.",
+    "Her family's bullock cart carried her wedding gifts, her new saree, and all her hopes."
+   ]
+  },
+  {
+   "setting": "flood",
+   "chars": [
+    {
+     "id": "kamala",
+     "x": 0.35,
+     "s": 0.9,
+     "override": {
+      "tint": null,
+      "hair": "long",
+      "pose": "phone"
+     }
+    }
+   ],
+   "fx": [
+    "sepia"
+   ],
+   "sfx": [
+    "rain"
+   ],
+   "lines": [
+    "But the monsoon came early that year.",
+    "The stream beside the banyan burst its banks and flooded the highway.",
+    "The cart was swept away. And Kamala was left alone on the road, in her wet wedding saree."
+   ]
+  },
+  {
+   "setting": "flood",
+   "chars": [
+    {
+     "id": "kamala",
+     "x": 0.35,
+     "s": 0.9,
+     "override": {
+      "tint": null,
+      "hair": "long",
+      "pose": "phone"
+     }
+    }
+   ],
+   "fx": [
+    "sepia"
+   ],
+   "sfx": [
+    "rain",
+    "engine"
+   ],
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "lines": [
+    "She waved at every truck that passed.",
+    "Eleven trucks drove past her that night.",
+    {
+     "t": "Not one of them stopped.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "banyan",
+   "fx": [
+    "sepia",
+    "flicker"
+   ],
+   "sfx": [
+    "water"
+   ],
+   "focus": [
+    0.62,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "lines": [
+    "In the morning, villagers found her in the stream, under the banyan, still dressed as a bride.",
+    {
+     "t": "Except when they pulled her out, her red saree had turned completely white.",
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "setting": "dhaba",
+   "chars": [
+    {
+     "id": "pochamma",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "sfx": [
+    "crickets"
+   ],
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.3,
+    1.5
+   ],
+   "lines": [
+    "Since then, Pochamma said, she waits there.",
+    "She asks every driver for a lift.",
+    {
+     "t": "If you stop, she rides with you. And she never gets out.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "dhaba",
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.28
+    },
+    {
+     "id": "chotu",
+     "x": 0.36,
+     "s": 0.95
+    }
+   ],
+   "sfx": [
+    "crickets"
+   ],
+   "lines": [
+    "Raju laughed, and threw a few coins on the table.",
+    "Chotu didn't laugh.",
+    "Before they left, he tied a fresh lemon and chilli to the truck's grille, and touched it twice, for luck."
+   ]
+  },
+  {
+   "setting": "title_card",
+   "args": {
+    "kicker": "Chapter two",
+    "title": "The Loop"
+   },
+   "chapter": "Chapter 2: The Loop",
+   "hold": 4.5,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "setting": "truck_road",
+   "sfx": [
+    "engine",
+    "crickets"
+   ],
+   "fx": [],
+   "lines": [
+    "They drove on. The highway emptied. No headlights in front of them. None behind.",
+    "At twelve forty-seven, the fog came.",
+    "Thick and white, like someone had poured milk over the road."
+   ],
+   "hold": 3.5
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "tree": true,
+    "woman_far": true,
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.53,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.45
+   ],
+   "lines": [
+    "Then the headlights found the banyan.",
+    "And under the banyan, a woman in a white saree, waving.",
+    {
+     "t": "Slowly. Like she had all the time in the world.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.66,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "fx": [
+    "shake"
+   ],
+   "lines": [
+    "Chotu grabbed Raju's arm.",
+    "Raju didn't slow down. He pressed the accelerator, and the truck roared past her, so close her hair moved in the wind."
+   ]
+  },
+  {
+   "setting": "truck_road",
+   "sfx": [
+    "engine"
+   ],
+   "fx": [
+    "pull"
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "lines": [
+    "Chotu turned around in his seat.",
+    {
+     "t": "The road behind them was empty.",
+     "pause": 1.0
+    }
+   ],
+   "hold": 2.0
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "tree": true,
+    "woman_far": true,
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "fx": [
+    "flicker"
+   ],
+   "lines": [
+    "Ten minutes later, the road curved.",
+    "And there was the banyan again. The same red threads. The same woman. Waving."
+   ]
+  },
+  {
+   "setting": "truck_road",
+   "args": {
+    "tree": true
+   },
+   "sfx": [
+    "engine",
+    "crickets"
+   ],
+   "lines": [
+    "Raju checked the milestone by the road.",
+    "Nagpur. Four hundred and twelve kilometres.",
+    {
+     "t": "It was the exact same stone they had passed ten minutes before.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "tree": true,
+    "woman_far": true,
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "fx": [
+    "flicker"
+   ],
+   "focus": [
+    0.53,
+    0.42
+   ],
+   "zoom": [
+    1.2,
+    1.7
+   ],
+   "lines": [
+    "He drove past again. Faster.",
+    "Ten minutes later, the banyan.",
+    "This time she was standing closer to the road. Close enough for the headlights to show her feet."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine",
+    "song"
+   ],
+   "fx": [
+    "flicker"
+   ],
+   "lines": [
+    "Then the engine started coughing.",
+    "The radio turned on by itself, playing an old wedding song Raju hadn't heard since he was a boy.",
+    "He switched it off. It kept playing."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine",
+    "song"
+   ],
+   "lines": [
+    "He tried to turn the truck around. Back to the dhaba. Back to the lights, and the chai, and the people.",
+    "But every road he took bent and curved, and brought them back to the same fog, the same tree, the same woman."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.4
+   ],
+   "lines": [
+    "Chotu was crying now.",
+    "Bhai, he said. She won't let us go. Please. Stop the truck."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.3,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.72,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.4
+   ],
+   "lines": [
+    "Raju remembered something his mother used to say, when he was a boy in the village.",
+    "A spirit that is refused will keep asking. Not because it is angry. Because it has nothing else left to do."
+   ]
+  },
+  {
+   "setting": "banyan",
+   "args": {
+    "truck": true
+   },
+   "chars": [
+    {
+     "id": "kamala",
+     "x": 0.66,
+     "s": 0.8
+    }
+   ],
+   "fx": [
+    "hit",
+    "pulse"
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "thumb": true,
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "lines": [
+    {
+     "t": "On the fourth time, Raju stopped.",
+     "pause": 1.5
+    }
+   ],
+   "hold": 2.5
+  },
+  {
+   "setting": "title_card",
+   "args": {
+    "kicker": "Chapter three",
+    "title": "The Passenger"
+   },
+   "chapter": "Chapter 3: The Passenger",
+   "hold": 4.5,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "kamala",
+     "x": 0.5,
+     "s": 1.25
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine",
+    "jingle"
+   ],
+   "lines": [
+    "The passenger door opened by itself.",
+    "She climbed in without a word, and the cabin filled with the smell of river mud and jasmine.",
+    "She sat between them, her long hair hanging over her face, water dripping on the floor."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "kamala",
+     "x": 0.5,
+     "s": 1.25
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine",
+    "jingle"
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "lines": [
+    "Raju drove. He didn't look at her. He couldn't.",
+    "Every time the truck hit a bump, her anklets jingled."
+   ]
+  },
+  {
+   "setting": "feet",
+   "fx": [
+    "hit"
+   ],
+   "sfx": [
+    "jingle",
+    "engine"
+   ],
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.53,
+    0.55
+   ],
+   "lines": [
+    "Chotu looked down at the sound.",
+    {
+     "t": "Her feet were on backwards. Heels in front. Toes behind.",
+     "pause": 1.2
+    }
+   ],
+   "hold": 1.5
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "lines": [
+    "Raju slammed the brakes.",
+    "The seat between them was empty. Not wet. Not even warm."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "lines": [
+    "For a moment, they just breathed.",
+    "Raju laughed. A broken, ugly laugh. Just tired, he told himself.",
+    "He reached up to fix the mirror."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "fogwall": true,
+    "mirror": "face"
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "fx": [
+    "hit",
+    "pulse"
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.5,
+    0.11
+   ],
+   "zoom": [
+    1.4,
+    2.4
+   ],
+   "lines": [
+    "She was in the back, in the sleeper berth, sitting perfectly still.",
+    "Her hair parted, and for the first time, they saw her face.",
+    {
+     "t": "Young. Beautiful. And so, so tired.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "temple": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine",
+    "bells"
+   ],
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "lines": [
+    "She raised one wet finger and pointed out of the windshield.",
+    "To a dirt road leading off the highway, across the stream, to a little temple with a single lamp burning.",
+    "Her husband's village. The place she never reached."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "temple": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.72,
+    0.4
+   ],
+   "zoom": [
+    1.2,
+    1.4
+   ],
+   "lines": [
+    "Chotu whispered, Bhai. She doesn't want to hurt us.",
+    {
+     "t": "She just wants to go home.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "title_card",
+   "args": {
+    "kicker": "Chapter four",
+    "title": "The Last Ride"
+   },
+   "chapter": "Chapter 4: The Last Ride",
+   "hold": 4.5,
+   "zoom": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "temple": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "zoom": [
+    1.1,
+    1.35
+   ],
+   "lines": [
+    "Raju looked at that dirt road for a long time.",
+    "Every instinct from twenty-two years of night driving told him to put his foot down and never look back.",
+    "But he kept thinking about those eleven trucks."
+   ]
+  },
+  {
+   "setting": "flood",
+   "chars": [
+    {
+     "id": "kamala",
+     "x": 0.35,
+     "s": 0.9,
+     "override": {
+      "tint": null,
+      "hair": "long",
+      "pose": "phone"
+     }
+    }
+   ],
+   "fx": [
+    "sepia"
+   ],
+   "sfx": [
+    "rain",
+    "engine"
+   ],
+   "lines": [
+    "Eleven drivers, warm and dry in their cabins, watching a girl in a wedding saree wave in the rain.",
+    "And deciding she wasn't their problem."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "temple": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "zoom": [
+    1.3,
+    1.5
+   ],
+   "lines": [
+    "He thought, thirty years ago, I would have been one of them.",
+    "I would have driven past too.",
+    {
+     "t": "He turned the wheel.",
+     "pause": 1.0
+    }
+   ]
+  },
+  {
+   "setting": "river_temple",
+   "args": {
+    "truck": true
+   },
+   "sfx": [
+    "engine",
+    "bells"
+   ],
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "lines": [
+    "So Raju did what eleven drivers hadn't done. He turned off the highway, and took her home.",
+    "The truck crossed an old stone bridge over the stream."
+   ],
+   "hold": 3.5
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "temple": true,
+    "mirror": "face"
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "sfx": [
+    "engine",
+    "bells"
+   ],
+   "fx": [
+    "pulse"
+   ],
+   "lines": [
+    "In the mirror, Kamala was smiling. A single tear ran down her cheek.",
+    "Ahead, the temple lamp glowed, and they could hear wedding bells.",
+    "Raju smiled too. For the first time that night, he wasn't afraid."
+   ]
+  },
+  {
+   "setting": "river_temple",
+   "args": {
+    "truck": true,
+    "lamp": false
+   },
+   "fx": [
+    "hit",
+    "flicker"
+   ],
+   "sfx": [
+    "engine"
+   ],
+   "lines": [
+    {
+     "t": "Then the lamp went out.",
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "setting": "banyan",
+   "args": {
+    "truck": true
+   },
+   "fx": [
+    "red",
+    "pulse",
+    "flicker"
+   ],
+   "sfx": [
+    "engine",
+    "water"
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "lines": [
+    "The headlights showed no temple. No village. No bridge.",
+    "Only the banyan tree, its roots hanging down like open arms.",
+    "They had never left the highway. They had driven in a circle, straight back to the stream."
+   ]
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "water": true
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "fx": [
+    "shake",
+    "red"
+   ],
+   "sfx": [
+    "water",
+    "engine"
+   ],
+   "lines": [
+    "Water came up through the floor. Cold, brown monsoon water, in a month without rain.",
+    "Chotu screamed. Raju pulled at the door. It wouldn't open."
+   ],
+   "hold": 2.0
+  },
+  {
+   "setting": "cab",
+   "args": {
+    "water": true,
+    "mirror": "smile"
+   },
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.27,
+     "s": 1.3
+    },
+    {
+     "id": "chotu",
+     "x": 0.75,
+     "s": 1.25
+    }
+   ],
+   "fx": [
+    "red",
+    "pulse",
+    "fast",
+    "hit"
+   ],
+   "sfx": [
+    "water"
+   ],
+   "focus": [
+    0.5,
+    0.11
+   ],
+   "zoom": [
+    1.5,
+    2.6
+   ],
+   "lines": [
+    "In the mirror, Kamala's smile kept stretching. Wider. And wider.",
+    "And she said, so softly,",
+    {
+     "t": "Eleven trucks drove past me. Now you know how it felt.",
+     "pause": 1.8
+    }
+   ]
+  },
+  {
+   "setting": "banyan",
+   "args": {
+    "truck": true,
+    "police": true
+   },
+   "sfx": [
+    "engine",
+    "crickets"
+   ],
+   "fx": [
+    "pull"
+   ],
+   "lines": [
+    "The police found the truck the next morning.",
+    "Engine running. Cabin full of water. And one silver anklet on the seat."
+   ]
+  },
+  {
+   "setting": "banyan",
+   "chars": [
+    {
+     "id": "raju",
+     "x": 0.54,
+     "s": 0.8,
+     "override": {
+      "tint": [
+       0.66,
+       0.7,
+       0.76
+      ]
+     }
+    },
+    {
+     "id": "kamala",
+     "x": 0.64,
+     "s": 0.8
+    },
+    {
+     "id": "chotu",
+     "x": 0.74,
+     "s": 0.78,
+     "override": {
+      "tint": [
+       0.66,
+       0.7,
+       0.76
+      ]
+     }
+    }
+   ],
+   "fx": [
+    "pulse"
+   ],
+   "sfx": [
+    "crickets",
+    "jingle"
+   ],
+   "focus": [
+    0.64,
+    0.6
+   ],
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "lines": [
+    "Drivers on N H forty-four still slow down at the old banyan after midnight.",
+    "They say a woman in white waves at the headlights.",
+    "But lately, they say, she isn't alone.",
+    {
+     "t": "Now there are three of them.",
+     "pause": 2.0
+    }
+   ],
+   "hold": 3.0
+  },
+  {
+   "setting": "end_card",
+   "args": {
+    "line": "Would you have stopped for her? Tell us in the comments."
+   },
+   "chapter": "End",
+   "hold": 2.0,
+   "lines": [
+    "Would you have stopped for her? Tell me in the comments.",
+    "And subscribe to The Dark Story Night, for a new story every night."
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Never Stop For The Woman Under The Banyan Tree | Indian Highway Horror Story",
+  "description": "On NH-44, truck drivers have one rule: after midnight, never stop at the old banyan tree. Raju had driven this highway for 22 years. That night, he broke the rule.\n\nAn original Indian folklore horror story, inspired by chudail legends of the highway.\n\nNew stories every night on The Dark Story Night.\n\n#horrorstory #indianhorror #chudail #scarystories #truckdriver #NH44",
+  "tags": [
+   "indian horror story",
+   "chudail story",
+   "highway horror story",
+   "truck driver horror",
+   "banyan tree ghost",
+   "scary stories",
+   "animated horror story",
+   "dark story night",
+   "NH44",
+   "telangana horror"
+  ],
+  "pinned": "Would you have stopped for her? 👇"
+ },
+ "scene_lead": 0.9,
+ "tail": 1.0
+}

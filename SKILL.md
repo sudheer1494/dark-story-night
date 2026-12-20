@@ -23,6 +23,13 @@ Stack: kokoro-onnx (GitHub, Apache-2.0) · cairocffi · OpenCV · Pillow · soun
 6. **Check**: pull 6 stills with `ffmpeg -ss T -i X.mp4 -frames:v 1`, confirm captions don't collide with the hook banner and the reveal frame reads.
 7. **Deliver**: save the MP4, thumbnail, cast sheet and upload text to Google Drive (folder "The Dark Story Night/Shorts").
 
+## Long-form (10-minute) videos
+- `python3 scripts/render_long.py stories/the-banyan-road.json out/banyan --preview` → one still per scene (check framing).
+- `--tts-only` → records narration (cached per line) and prints TOTAL length. Hit the target with `pause`, `scene_lead` and per-scene `hold` without re-recording.
+- Full render: 1920x1080, chapter cards (`setting: title_card` + `chapter`), end card, cross-fades, per-scene `sfx` (engine, crickets, rain, jingle, bells, water, song), music bed, thumbnail (`thumb: true` scene + `thumb_text`), chapters in the upload text.
+- Extra settings: banyan, truck_road, cab (+mirror face/smile, fogwall, tree, woman_far, temple, water), dhaba, wedding, flood, river_temple, feet, title_card, end_card. Ghost characters: `"tint": [r,g,b]`. Flashbacks: fx `sepia`.
+- About 1,230 words of narration + pauses ≈ 10:00. Render ≈ 11 min on 2 CPU cores plus ≈ 15 min for narration.
+
 ## Rules
 - Original fiction only; label "Original fiction" in the description. Enable YouTube's altered/synthetic content disclosure if required.
 - Keep the threat's face glowing only in the reveal scenes; earlier scenes keep it small/distant.

@@ -8,6 +8,14 @@ import numpy as np, cairocffi as cairo, cv2
 
 CW, CH = 1210, 2150          # canvas (output is 1080x1920 crop with room to zoom)
 GROUND = 0.80                # ground line as fraction of CH
+GLOW_CTX = None              # cairo context of the current scene's glow layer (settings may draw lamps into it)
+FG = {}                      # setting -> foreground painter drawn over the cast (dashboards, counters)
+
+def set_canvas(landscape=False):
+    """portrait 9:16 (Shorts) or landscape 16:9 (long-form)."""
+    global CW, CH, GROUND
+    CW, CH = (2150, 1210) if landscape else (1210, 2150)
+    GROUND = 0.82 if landscape else 0.80
 
 PALETTES = {
     "blue":  dict(sky_top=(0.02,0.03,0.07), sky_bot=(0.10,0.14,0.24), accent=(0.55,0.70,1.0), warm=(1.0,0.72,0.35), fog=(0.45,0.55,0.75)),
@@ -319,6 +327,11 @@ def person(c, x, gy, h, d, glow, flip=False, col=(0.0, 0.0, 0.0)):
     if hair == "long":
         c.move_to(hx - head_r * 1.05, hy); c.curve_to(hx - head_r * 1.4, hy + head_r * 2, hx - sw * 0.9, sh_y + h * 0.1, hx - sw * 0.7, sh_y + h * 0.16)
         c.line_to(hx + sw * 0.7, sh_y + h * 0.16); c.curve_to(hx + sw * 0.9, sh_y + h * 0.1, hx + head_r * 1.4, hy + head_r * 2, hx + head_r * 1.05, hy); c.close_path(); c.fill()
+    elif hair == "verylong":
+        c.move_to(hx - head_r * 1.1, hy - head_r * 0.2)
+        c.curve_to(hx - head_r * 1.6, hy + head_r * 3, hx - sw * 1.05, hip_y - h * 0.1, hx - sw * 0.8, hip_y + h * 0.02)
+        c.line_to(hx + sw * 0.8, hip_y + h * 0.02)
+        c.curve_to(hx + sw * 1.05, hip_y - h * 0.1, hx + head_r * 1.6, hy + head_r * 3, hx + head_r * 1.1, hy - head_r * 0.2); c.close_path(); c.fill()
     elif hair == "bun":
         c.arc(hx - s * head_r * 0.6, hy - head_r * 0.7, head_r * 0.55, 0, 6.3); c.fill()
     elif hair == "hat":
@@ -332,6 +345,11 @@ def person(c, x, gy, h, d, glow, flip=False, col=(0.0, 0.0, 0.0)):
     else:
         c.line_to(x + hw, hip_y); c.line_to(x - hw, hip_y)
     c.close_path(); c.fill()
+    if d.get("lungi"):
+        c.move_to(x - hw * 1.05, hip_y - h * 0.03); c.line_to(x + hw * 1.05, hip_y - h * 0.03)
+        c.line_to(x + hw * 1.25, top + h * 0.9); c.line_to(x - hw * 1.25, top + h * 0.9); c.close_path(); c.fill()
+    if d.get("towel"):                                   # cloth over one shoulder
+        c.move_to(x + sw * 0.2, sh_y - 4); c.line_to(x + sw * 1.1, sh_y - 4); c.line_to(x + sw * 1.05, sh_y + h * 0.17); c.line_to(x + sw * 0.75, sh_y + h * 0.17); c.close_path(); c.fill()
     # legs
     lw = h * (0.055 if kind != "entity" else 0.03) * build
     c.set_line_width(lw)
@@ -385,22 +403,38 @@ def render_scene(scene, story, seed=0):
     args = dict(scene.get("args", {}))
     if st in ("store", "monitor"):
         args["monitor"] = scene.get("monitor"); args["chardefs"] = chardefs
+    global GLOW_CTX
+    GLOW_CTX = gc
     if st in ("forest", "house"): sky(bc, P, rng, moon=scene.get("moon", True))
     SETTINGS[st](bc, P, rng, **args)
-    # characters: silhouette mask -> rim light + body
-    ms, mc = _surf()
+    # characters: silhouette mask -> rim light + body (black, or a pale tint for ghosts)
     gy = CH * GROUND
-    for ch in scene.get("chars", []):
-        d = dict(chardefs[ch["id"]]); d.update(ch.get("override", {}))
-        h = CH * 0.46 * ch.get("s", 1.0) * d.get("height", 1.0)
-        person(mc, CW * ch.get("x", 0.5), gy + ch.get("dy", 0) * CH, h, d, gc, flip=ch.get("flip", False), col=(1, 1, 1))
     base = _to_np(bs)
-    mask = _to_np(ms, alpha=True)[:, :, 3]
-    if mask.any():
+    acc = np.array(P["accent"][::-1]) * 255
+    for tinted in (False, True):
+        ms, mc = _surf(); tint = None
+        for ch in scene.get("chars", []):
+            d = dict(chardefs[ch["id"]]); d.update(ch.get("override", {}))
+            if bool(d.get("tint")) != tinted: continue
+            tint = d.get("tint") or tint
+            h = CH * 0.46 * ch.get("s", 1.0) * d.get("height", 1.0)
+            person(mc, CW * ch.get("x", 0.5), gy + ch.get("dy", 0) * CH, h, d, gc, flip=ch.get("flip", False), col=(1, 1, 1))
+        mask = _to_np(ms, alpha=True)[:, :, 3]
+        if not mask.any(): continue
         rim = cv2.GaussianBlur(cv2.dilate(mask, np.ones((9, 9), np.uint8)) - mask, (0, 0), 3)
-        acc = np.array(P["accent"][::-1]) * 255
-        base = (base * (1 - mask[..., None] / 255.0)).astype(np.uint8)              # black body
+        m = mask[..., None] / 255.0
+        if tinted:
+            shade = np.linspace(1.0, 0.55, CH)[:, None, None]                    # lighter at the head
+            body = np.array(tint[::-1]) * 255 * shade
+            base = (base * (1 - m) + body * m).astype(np.uint8)
+            base = cv2.add(base, cv2.GaussianBlur((m * body * 0.5).astype(np.uint8), (0, 0), 18))   # ghostly halo
+        else:
+            base = (base * (1 - m)).astype(np.uint8)
         base = cv2.add(base, (rim[..., None] / 255.0 * acc * 0.8).astype(np.uint8))
+    if st in FG:                                                 # foreground in front of the cast
+        fs, fc = _surf(); FG[st](fc, P, rng, **args)
+        f = _to_np(fs, alpha=True); a = f[:, :, 3:4] / 255.0
+        base = (base * (1 - a) + f[:, :, :3] * 1.0).astype(np.uint8)   # cairo data is premultiplied
     if st == "store" and scene.get("counter", True):            # foreground counter in front of the cast
         y0 = int(CH * GROUND - 330)
         base[y0:] = (base[y0:] * 0.15).astype(np.uint8) + np.array([14, 16, 15], np.uint8)
@@ -409,6 +443,9 @@ def render_scene(scene, story, seed=0):
     if glow.any():
         glow = cv2.add(glow, cv2.GaussianBlur(glow, (0, 0), 14)); glow = cv2.add(glow, cv2.GaussianBlur(glow, (0, 0), 40))
     # grade: red tint, vignette
+    if "sepia" in scene.get("fx", []):
+        g = cv2.cvtColor(base, cv2.COLOR_BGR2GRAY).astype(np.float32)
+        base = np.clip(np.dstack([g * 0.62, g * 0.86, g * 1.12]) * 1.15 + 8, 0, 255).astype(np.uint8)
     if "red" in scene.get("fx", []):
         base = cv2.addWeighted(base, 0.75, np.full_like(base, (0, 0, 90)), 0.25, 0)
     yy, xx = np.mgrid[0:CH, 0:CW]
